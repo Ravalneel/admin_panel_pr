@@ -1,0 +1,153 @@
+body{
+    background-color: #0e0e0e;
+    
+}
+.c1{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    background-color: blue;
+    margin-top: -700px;
+    margin-left: 600px;
+    z-index: -2;
+    background: linear-gradient(rgb(39, 39, 251),rgb(44, 119, 239));
+    opacity: 0.9;
+}
+.menu{
+    padding: 10px;
+    height: 585px;
+    width: 450px;
+    margin: auto;
+    text-align: center;
+    background-color:rgba(255, 255, 255, 0.13);
+    margin-top: 180px;
+    border-radius: 20px;
+    border: rgba(255, 255, 255, 0.13) 2px solid;
+    z-index: 1;
+    position: relative;
+}
+
+.c2{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    background-color: orange;
+    margin-top: 410px;
+    margin-left: 1060px;
+    z-index: -1;
+    background: linear-gradient(rgb(225, 77, 9),rgb(255, 163, 82));
+}
+h1{
+    color: white;
+    opacity: 1;
+    margin-top: 50px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.un{
+    font-weight: bold;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: large;
+    margin-right: 280px;
+    margin-top: 200px;
+}
+.ep{
+    border-radius: 2px;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+    height: 45px;
+    width: 365px;
+    padding-left: 10px;
+    margin-top: 8px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif\;
+}
+input::placeholder{
+    color: white;
+}
+.pwd{
+    font-weight: bold;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: large;
+    margin-right: 280px;
+    margin-top: 300px;
+}
+.pd{
+    border-radius: 2px;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+    height: 45px;
+    width: 365px;
+    padding-left: 10px;
+    margin-top: 8px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+input::placeholder{
+    color: white;
+}
+.li{
+    border-radius: 2px;
+    border: none;
+    /* background-color:white ;
+    color: rgba(255, 255, 255, 0.1); */
+    height: 45px;
+    width: 375px;
+    padding-left: 10px;
+    margin-top: 8px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+input::placeholder{
+    color: white;
+}
+.icon{
+    height: 40px;
+    width: 170px;
+    margin-top: 40px;
+    margin-left: -205px;
+    border-radius: 2px;
+    color: white;
+    background-color: rgba(255, 255, 255, 0.13);
+    border: none;
+}
+#icon{
+    color: white;
+    margin: 6px;
+    padding: 3px;
+}
+.logo{
+    height: 15px;
+    width: 80px;
+    margin-right: 8px;
+    margin-top: 20px;
+    margin: 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bolder;
+    font-size: larger;
+}
+.ficon{
+    height: 40px;
+    width: 170px;
+    margin-top: -40px;
+    margin-left: 242px;
+    border-radius: 2px;
+    color: white;
+    background-color: rgba(255, 255, 255, 0.13);
+}
+#ficon{
+    color: white;
+    margin: 9px;
+    padding: 3px;
+}
+.flogo{
+    height: 13px;
+    width: 80px;
+    margin-right: 10px;
+    margin-top: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: larger;
+    font-weight: bold;
+}
+
+

@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.0-2/css/all.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.0-2/js/all.min.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="../Jquery.js"></script>
+</head>
+
+<body>
+  <!-- header start -->
+  <div class="header">
+    <div class="head">
+      <h1>Analytics</h1>
+    </div>
+    <div class="search"><input type="search" placeholder="Search here..."></div>
+    <div class="icon">
+      <i class="fa-regular fa-bell"></i>
+      <a href="login.html"><i class="fa-regular fa-user"></i></a>
+    </div>
+  </div>
+  <!-- header end -->
+
+  <!-- slidebar start -->
+
+  <header>
+    <div class="toggle">
+      <i class="fas fa-bars"></i>
+    </div>
+    <h3>Dashboard</h3>
+    <a href="#">
+      <i class="fas fa-sign-out-alt"></i>
+    </a>
+  </header>
+  <nav>
+    <ul>
+      <li>
+        <a class="toggle">
+          <span class="icon"><i class="fas fa-bars"></i></span>
+          <span class="title">Menu</span>
+        </a>
+      </li>
+      <li>
+        <a href="#">
+          <span class="icon"><i class="fas fa-home"></i></span>
+          <span class="title">Home</span>
+        </a>
+      </li>
+      <li>
+        <a href="#">
+          <span class="icon"><i class="fas fa-user"></i></span>
+          <span class="title">Profile</span>
+        </a>
+      </li>
+      <li>
+        <a href="#">
+          <span class="icon"><i class="fas fa-envelope"></i></span>
+          <span class="title">Messages</span>
+        </a>
+      </li>
+      <li>
+        <a href="#">
+          <span class="icon"><i class="fas fa-info"></i></span>
+          <span class="title">Help</span>
+        </a>
+      </li>
+      <li>
+        <a href="#">
+          <span class="icon"><i class="fas fa-cog"></i></span>
+          <span class="title">Setting</span>
+        </a>
+      </li>
+      <li>
+        <a href="#">
+          <span class="icon"><i class="fas fa-lock"></i></span>
+          <span class="title">Password</span>
+        </a>
+      </li>
+      <li>
+        <a href="#">
+          <span class="icon"><i class="fas fa-sign-out-alt"></i></span>
+          <span class="title">Sign Out</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- slidebar end -->
+
+  <!-- cards start  -->
+  <div class="main">
+    <div class="one">
+      <img src="img/img1.jpg" alt="img">
+      <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Facere minima sed ad recusandae earum libero veniam
+        esse officia. Vero nam sint tempore quis, alias molestias delectus, consectetur porro eius maxime facilis animi
+        ex?</p>
+      <button class="btn-hover color-9">Read More</button>
+    </div>
+    <div class="two">
+      <img src="img/img2.avif" alt="img">
+      <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Facere minima sed ad recusandae earum libero veniam
+        esse officia. Vero nam sint tempore quis, alias molestias delectus, consectetur porro eius maxime facilis animi
+        ex?</p>
+      <button class="btn-hover color-9">Read More</button>
+    </div>
+    <div class="three">
+      <img src="img/img3.png" alt="img">
+      <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Facere minima sed ad recusandae earum libero veniam
+        esse officia. Vero nam sint tempore quis, alias molestias delectus, consectetur porro eius maxime facilis animi
+        ex?</p>
+      <button class="btn-hover color-9">Read More</button>
+    </div>
+    <div class="four">
+      <img src="img/img4.avif" alt="img">
+      <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Facere minima sed ad recusandae earum libero veniam
+        esse officia. Vero nam sint tempore quis, alias molestias delectus, consectetur porro eius maxime facilis animi
+        ex?</p>
+      <button class="btn-hover color-9">Read More</button>
+    </div>
+  </div>
+  <!-- cards end -->
+  <br><br><br>
+  <!-- chart start -->
+  <div id="app" style="margin-left: 320px;padding-right: 200px;">
+    <div id="chart">
+      <apexchart ref="realtimeChart" type=line height=350 :options="chartOptions" :series="series" />
+    </div>
+  </div>
+  <!-- chart end -->
+  <br><br>
+  <!-- map start  -->
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3672.0961147252797!2d72.566676075912!3d23.020242916413917!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e8455be50d06d%3A0x42281e8fbde04f1d!2sAnalytic%20Solutions!5e0!3m2!1sen!2sin!4v1707746615082!5m2!1sen!2sin"
+    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <!-- map end  -->
+  <br><br><br>
+  <!-- calender start  -->
+  <div class="wrapper">
+
+    <div class="container-calendar">
+      <h3 id="monthAndYear"></h3>
+
+      <div class="button-container-calendar">
+        <button id="previous" onclick="previous()">&#8249;</button>
+        <button id="next" onclick="next()">&#8250;</button>
+      </div>
+
+      <table class="table-calendar" id="calendar" data-lang="en">
+        <thead id="thead-month"></thead>
+        <tbody id="calendar-body"></tbody>
+      </table>
+
+      <div class="footer-container-calendar">
+        <label for="month">Jump To: </label>
+        <select id="month" onchange="jump()">
+          <option value=0>Jan</option>
+          <option value=1>Feb</option>
+          <option value=2>Mar</option>
+          <option value=3>Apr</option>
+          <option value=4>May</option>
+          <option value=5>Jun</option>
+          <option value=6>Jul</option>
+          <option value=7>Aug</option>
+          <option value=8>Sep</option>
+          <option value=9>Oct</option>
+          <option value=10>Nov</option>
+          <option value=11>Dec</option>
+        </select>
+        <select id="year" onchange="jump()"></select>
+      </div>
+
+    </div>
+
+  </div>
+  <!-- calender end  -->
+  <br>
+  <hr>
+  <br>
+  <!-- footer start -->
+  <div class="footer">
+    <h1>Copyright@2024</h1>
+  </div>
+  <!-- footer end -->
+</body>
+
+</html>
+<script>
+  var getSidebar = document.querySelector('nav');
+  var getToggle = document.getElementsByClassName('toggle');
+  for (var i = 0; i <= getToggle.length; i++) {
+    getToggle[i].addEventListener('click', function () {
+      getSidebar.classList.toggle('active');
+    });
+  }
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vue/2.6.10/vue.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/apexcharts/3.6.3/apexcharts.min.js"></script>
+<script src="https://unpkg.com/vue-apexcharts"></script>
+<script>
+  var lastDate = 0;
+  var data = [];
+
+  function getDayWiseTimeSeries(baseval, count, yrange) {
+    var i = 0;
+    while (i < count) {
+      var x = baseval;
+      var y =
+        Math.floor(Math.random() * (yrange.max - yrange.min + 1)) + yrange.min;
+
+      data.push({
+        x,
+        y
+      });
+      lastDate = baseval;
+      baseval += 86400000;
+      i++;
+    }
+  }
+
+  getDayWiseTimeSeries(new Date("11 Feb 2017 GMT").getTime(), 10, {
+    min: 10,
+    max: 90
+  });
+
+  function getNewSeries(baseval, yrange) {
+    var newDate = baseval + 86400000;
+    lastDate = newDate;
+    data.push({
+      x: newDate,
+      y: Math.floor(Math.random() * (yrange.max - yrange.min + 1)) + yrange.min
+    });
+  }
+
+  function resetData() {
+    data = data.slice(data.length - 10, data.length);
+  }
+
+  new Vue({
+    el: "#chart",
+    components: {
+      apexchart: VueApexCharts
+    },
+    data: {
+      series: [
+        {
+          data: data.slice()
+        }
+      ],
+      chartOptions: {
+        chart: {
+          animations: {
+            enabled: true,
+            easing: "linear",
+            dynamicAnimation: {
+              speed: 2000
+            }
+          },
+          toolbar: {
+            show: false
+          },
+          zoom: {
+            enabled: false
+          }
+        },
+        dataLabels: {
+          enabled: false
+        },
+        stroke: {
+          curve: "smooth"
+        },
+
+        title: {
+          text: "Dynamic Updating Chart",
+          align: "left"
+        },
+        markers: {
+          size: 0
+        },
+        xaxis: {
+          type: "datetime",
+          range: 777600000
+        },
+        yaxis: {
+          max: 100
+        },
+        legend: {
+          show: false
+        }
+      }
+    },
+    mounted: function () {
+      this.intervals();
+    },
+    methods: {
+      intervals: function () {
+        var me = this;
+        window.setInterval(function () {
+          getNewSeries(lastDate, {
+            min: 10,
+            max: 90
+          });
+
+          me.$refs.realtimeChart.updateSeries([
+            {
+              data: data
+            }
+          ]);
+        }, 2000);
+
+        // every 60 seconds, we reset the data
+        window.setInterval(function () {
+          resetData();
+          me.$refs.realtimeChart.updateSeries(
+            [
+              {
+                data
+              }
+            ],
+            false,
+            true
+          );
+        }, 60000);
+      }
+    }
+  });
+</script>
+<!-- calender start  -->
+<script>
+  function generate_year_range(start, end) {
+    var years = "";
+    for (var year = start; year <= end; year++) {
+        years += "<option value='" + year + "'>" + year + "</option>";
+    }
+    return years;
+}
+
+today = new Date();
+currentMonth = today.getMonth();
+currentYear = today.getFullYear();
+selectYear = document.getElementById("year");
+selectMonth = document.getElementById("month");
+
+
+createYear = generate_year_range(1970, 2050);
+/** or
+ * createYear = generate_year_range( 1970, currentYear );
+ */
+
+document.getElementById("year").innerHTML = createYear;
+
+var calendar = document.getElementById("calendar");
+var lang = calendar.getAttribute('data-lang');
+
+var months = "";
+var days = "";
+
+var monthDefault = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+
+var dayDefault = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+
+if (lang == "en") {
+    months = monthDefault;
+    days = dayDefault;
+} else if (lang == "id") {
+    months = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September", "Oktober", "November", "Desember"];
+    days = ["Ming", "Sen", "Sel", "Rab", "Kam", "Jum", "Sab"];
+} else if (lang == "fr") {
+    months = ["Janvier", "Février", "Mars", "Avril", "Mai", "Juin", "Juillet", "Août", "Septembre", "Octobre", "Novembre", "Décembre"];
+    days = ["dimanche", "lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"];
+} else {
+    months = monthDefault;
+    days = dayDefault;
+}
+
+
+var $dataHead = "<tr>";
+for (dhead in days) {
+    $dataHead += "<th data-days='" + days[dhead] + "'>" + days[dhead] + "</th>";
+}
+$dataHead += "</tr>";
+
+//alert($dataHead);
+document.getElementById("thead-month").innerHTML = $dataHead;
+
+
+monthAndYear = document.getElementById("monthAndYear");
+showCalendar(currentMonth, currentYear);
+
+
+
+function next() {
+    currentYear = (currentMonth === 11) ? currentYear + 1 : currentYear;
+    currentMonth = (currentMonth + 1) % 12;
+    showCalendar(currentMonth, currentYear);
+}
+
+function previous() {
+    currentYear = (currentMonth === 0) ? currentYear - 1 : currentYear;
+    currentMonth = (currentMonth === 0) ? 11 : currentMonth - 1;
+    showCalendar(currentMonth, currentYear);
+}
+
+function jump() {
+    currentYear = parseInt(selectYear.value);
+    currentMonth = parseInt(selectMonth.value);
+    showCalendar(currentMonth, currentYear);
+}
+
+function showCalendar(month, year) {
+
+    var firstDay = ( new Date( year, month ) ).getDay();
+
+    tbl = document.getElementById("calendar-body");
+
+    
+    tbl.innerHTML = "";
+
+    
+    monthAndYear.innerHTML = months[month] + " " + year;
+    selectYear.value = year;
+    selectMonth.value = month;
+
+    // creating all cells
+    var date = 1;
+    for ( var i = 0; i < 6; i++ ) {
+        
+        var row = document.createElement("tr");
+
+        
+        for ( var j = 0; j < 7; j++ ) {
+            if ( i === 0 && j < firstDay ) {
+                cell = document.createElement( "td" );
+                cellText = document.createTextNode("");
+                cell.appendChild(cellText);
+                row.appendChild(cell);
+            } else if (date > daysInMonth(month, year)) {
+                break;
+            } else {
+                cell = document.createElement("td");
+                cell.setAttribute("data-date", date);
+                cell.setAttribute("data-month", month + 1);
+                cell.setAttribute("data-year", year);
+                cell.setAttribute("data-month_name", months[month]);
+                cell.className = "date-picker";
+                cell.innerHTML = "<span>" + date + "</span>";
+
+                if ( date === today.getDate() && year === today.getFullYear() && month === today.getMonth() ) {
+                    cell.className = "date-picker selected";
+                }
+                row.appendChild(cell);
+                date++;
+            }
+
+
+        }
+
+        tbl.appendChild(row);
+    }
+
+}
+
+function daysInMonth(iMonth, iYear) {
+    return 32 - new Date(iYear, iMonth, 32).getDate();
+}
+</script>
+<!-- calender end  -->
